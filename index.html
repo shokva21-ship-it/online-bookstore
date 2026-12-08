@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BookHaven — Online Bookstore</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <div class="container header-inner">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i
+                            class="fa-solid fa-book-open"></i></span>
+                    <span class="logo-text">BookHaven</span>
+                </a>
+
+                <nav class="nav">
+                    <a href="#hore" class="nav-link">Home</a>
+                    <a href="#catalog" class="nav-link">Catalog</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-actions">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            placeholder="Search books, authors...">
+                    </div>
+                    <button class="icon-btn" aria-label="Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="badge">0</span>
+                    </button>
+                    <button class="cart-btn">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>Cart</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="pill-badge">
+                        <i class="fa-solid fa-sparkles"></i> Book of the Week
+                    </span>
+                    <h1>The Shadow of the Wind</h1>
+                    <p class="hero-author">by Carlos Ruiz Zafón</p>
+                    <div class="hero-rating">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <span>4.9 (2,480 reviews)</span>
+                    </div>
+                    <p class="hero-desc">
+                        Hidden in the heart of the old city of Barcelona is the
+                        Cemetery of Forgotten Books, a labyrinthine library of
+                        obscure and forgotten titles that have long been out of
+                        print.
+                    </p>
+                    <div class="hero-price-row">
+                        <span class="price-current">$18.99</span>
+                        <span class="price-old">$24.00</span>
+                        <span class="discount-tag">Save 21%</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn btn-primary">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="#about" class="btn btn-outline">
+                            <i class="fa-regular fa-eye"></i> Read Preview
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="book-3d">
+                        <div class="book-spine"></div>
+                        <div class="book-cover">
+                            <span class="cover-series">THE CEMETERY OF FORGOTTEN
+                                BOOKS</span>
+                            <div class="cover-emblem">
+                                <i class="fa-solid fa-feather-pointed"></i>
+                            </div>
+                            <h2>The Shadow of the Wind</h2>
+                            <p>CARLOS RUIZ ZAFÓN</p>
+                            <span class="cover-edition">Collector's
+                                Hardcover</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="catalog">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-tag">Curated Collection</span>
+                        <h2>Explore Our Library</h2>
+                    </div>
+                    <div class="category-tabs">
+                        <button class="tab active">All Books</button>
+                        <button class="tab">Fiction</button>
+                        <button class="tab">Business</button>
+                        <button class="tab">Science</button>
+                        <button class="tab">Programming</button>
+                    </div>
+                </div>
+
+                <div class="book-grid">
+                    <article class="book-card">
+                        <div class="card-cover cover-amber">
+                            <span class="card-badge">Bestseller</span>
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>ATOMIC HABITS</span>
+                                <small>James Clear</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Business & Growth</span>
+                            <h3>Atomic Habits</h3>
+                            <p class="card-author">James Clear</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.9</span>
+                                <span class="card-pages">320 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$16.50</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="card-cover cover-forest">
+                            <span class="card-badge">Staff Pick</span>
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>DUNE</span>
+                                <small>Frank Herbert</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Sci-Fi & Fiction</span>
+                            <h3>Dune</h3>
+                            <p class="card-author">Frank Herbert</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.8</span>
+                                <span class="card-pages">688 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$19.99</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="card-cover cover-slate">
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>CLEAN CODE</span>
+                                <small>Robert C. Martin</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Programming</span>
+                            <h3>Clean Code</h3>
+                            <p class="card-author">Robert C. Martin</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.7</span>
+                                <span class="card-pages">464 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$34.00</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="card-cover cover-burgundy">
+                            <span class="card-badge">New</span>
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>SAPIENS</span>
+                                <small>Yuval Noah Harari</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Science & History</span>
+                            <h3>Sapiens: A Brief History</h3>
+                            <p class="card-author">Yuval Noah Harari</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.8</span>
+                                <span class="card-pages">443 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$21.50</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="card-cover cover-teal">
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>DEEP WORK</span>
+                                <small>Cal Newport</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Business & Growth</span>
+                            <h3>Deep Work</h3>
+                            <p class="card-author">Cal Newport</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.8</span>
+                                <span class="card-pages">304 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$15.99</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="card-cover cover-indigo">
+                            <span class="card-badge">Classic</span>
+                            <button class="wish-btn" aria-label="Save"><i
+                                    class="fa-regular fa-heart"></i></button>
+                            <div class="mini-book">
+                                <span>THE ALCHEMIST</span>
+                                <small>Paulo Coelho</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-genre">Fiction</span>
+                            <h3>The Alchemist</h3>
+                            <p class="card-author">Paulo Coelho</p>
+                            <div class="card-meta">
+                                <span class="card-rating"><i
+                                        class="fa-solid fa-star"></i> 4.9</span>
+                                <span class="card-pages">208 pages</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-price">$14.25</span>
+                                <button class="btn-add"><i
+                                        class="fa-solid fa-plus"></i>
+                                    Add</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-story">
+                    <span class="section-tag">Our Story — Est. 2018</span>
+                    <h2>A Sanctuary for Curious Minds & Lifelong Readers</h2>
+                    <p>
+                        Founded in 2018 by a small collective of editors and
+                        independent booksellers, BookHaven began with a simple
+                        belief: every reader deserves thoughtful recommendations
+                        over endless algorithmic noise.
+                    </p>
+                    <p>
+                        Every title on our shelves is hand-selected, reviewed
+                        for print quality, and shipped in plastic-free,
+                        recyclable packaging straight to your doorstep.
+                    </p>
+
+                    <div class="quote-box">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <blockquote>
+                            "A room without books is like a body without a soul. We curate stories that stay with you long after the final page."
+                        </blockquote>
+                        <span>— Eleanor Vance, Head Curator</span>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i
+                                class="fa-solid fa-book-bookmark"></i></div>
+                        <h3>15,000+</h3>
+                        <p>Hand-curated hardcover & paperback titles</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i
+                                class="fa-solid fa-truck-fast"></i></div>
+                        <h3>48-Hour</h3>
+                        <p>Express nationwide delivery on all orders</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i
+                                class="fa-solid fa-leaf"></i></div>
+                        <h3>100% Eco</h3>
+                        <p>Plastic-free recycled Kraft packaging</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i
+                                class="fa-solid fa-users"></i></div>
+                        <h3>42 Clubs</h3>
+                        <p>Active monthly reader communities worldwide</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Visit Our Flagship or Request a Rare Title</h2>
+                    <p class="contact-lead">
+                        Looking for an out-of-print edition or need help with an
+                        order? Our booksellers respond within 4 business hours.
+                    </p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-icon"><i
+                                    class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <h4>Flagship Reading Room</h4>
+                                <p>742 Evergreen Terrace, Literary District, NY
+                                    10012</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon"><i
+                                    class="fa-solid fa-clock"></i></span>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon – Sat: 9:00 AM – 9:00 PM · Sun: 10:00 AM
+                                    – 6:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon"><i
+                                    class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <h4>Direct Support</h4>
+                                <p>hello@bookhaven.store · +1 (555) 234-8910</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <h3>Frequently Asked Questions</h3>
+                        <details open>
+                            <summary>How do I qualify for free
+                                shipping?</summary>
+                            <p>All orders over $35.00 automatically receive
+                                complimentary 48-hour tracked shipping.</p>
+                        </details>
+                        <details>
+                            <summary>Can I request a book not listed in the
+                                catalog?</summary>
+                            <p>Yes! Select "Special Book Request" in the form
+                                and share the title or ISBN.</p>
+                        </details>
+                        <details>
+                            <summary>What is your return policy?</summary>
+                            <p>Unread books in original condition can be
+                                returned or exchanged within 30 days.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3>Send Us a Message</h3>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name"
+                                placeholder="Azizbek Karimov" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email"
+                                placeholder="reader@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="topic">Subject</label>
+                            <select id="topic">
+                                <option>Special Book Request</option>
+                                <option>Order & Shipping Support</option>
+                                <option>Book Club Partnership</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message or Book ISBN</label>
+                            <textarea id="message" rows="4"
+                                placeholder="Tell us what you're looking for..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div class="footer-brand">
+                    <a href="#" class="logo logo-light">
+                        <span class="logo-icon"><i
+                                class="fa-solid fa-book-open"></i></span>
+                        <span class="logo-text">BookHaven</span>
+                    </a>
+                    <p>Independent online bookstore curating timeless literature
+                        and modern essentials since 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#catalog">Catalog</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#contact">Shipping Policy</a>
+                </div>
+                <p class="copyright">&copy; 2026 BookHaven Bookstore. All rights
+                    reserved.</p>
+            </div>
+        </footer>
+        <div class="cart-backdrop" id="cartBackdrop"></div>
+        <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+            <div class="cart-header">
+                <h3>Your Bag (<span id="drawerCount">0</span>)</h3>
+                <button type="button" class="cart-close" id="closeCart"
+                    aria-label="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="shipping-box">
+                <div class="shipping-text">
+                    <span id="shippingMsg">Add $35.00 more for <strong>FREE
+                            shipping</strong></span>
+                    <span id="shippingPct">0%</span>
+                </div>
+                <div class="shipping-track">
+                    <div class="shipping-fill" id="shippingFill"></div>
+                </div>
+            </div>
+
+            <div class="cart-items" id="cartItems"></div>
+
+            <div class="cart-footer">
+                <div class="summary-row">
+                    <span>Items (<span id="summaryQty">0</span>):</span>
+                    <span id="subtotalVal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Estimated Shipping:</span>
+                    <span id="shippingVal">$4.99</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Estimated Total:</span>
+                    <span id="totalVal">$0.00</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-full"
+                    id="checkoutBtn">Checkout</button>
+            </div>
+        </aside>
+        <script src="main.js"></script>
+    </body>
+</html>
